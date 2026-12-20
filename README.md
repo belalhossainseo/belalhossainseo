@@ -21,8 +21,6 @@ I help businesses grow visibility through **Local SEO, Link Building, and AI Sea
 ## 🤝 Connect
 
 - [GitHub](https://github.com/belalhossainseo)
-- [LinkedIn](https://www.linkedin.com/in/belalhossainseo)
-- [Email](mailto:belalhossainseo@gmail.com)
 
 ## 📊 GitHub Stats
 
